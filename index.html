@@ -1,0 +1,62 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>X Concurso Martín y Soler · Validación de propuestas</title>
+<meta property="og:title" content="X Concurso Martín y Soler · Propuestas visuales"><meta property="og:description" content="Elige tu propuesta favorita para la X edición (5–7 marzo 2027)."><meta property="og:image" content="img/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='80' font-size='80' font-family='serif'>X</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,700&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Montserrat,sans-serif;background:#f4f1ea;color:#222}
+header{padding:28px 16px 8px;text-align:center}h1{font-family:'Bodoni Moda',serif;font-size:clamp(24px,5vw,40px);margin:0}
+header p{max-width:640px;margin:8px auto;color:#555;font-size:15px}
+nav{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:12px;position:sticky;top:0;background:#f4f1eaee;z-index:5}
+nav button{border:2px solid #222;background:#fff;padding:10px 16px;font:600 14px Montserrat;cursor:pointer;border-radius:6px}
+nav button.on{background:#222;color:#fff}
+section{max-width:1100px;margin:0 auto;padding:16px}h2{font-family:'Bodoni Moda',serif;margin:32px 0 8px}
+.flyer{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:24px;align-items:start}
+@media(max-width:760px){.flyer{grid-template-columns:1fr}}
+.flyer img{width:100%;border-radius:4px;box-shadow:0 6px 24px #0003}
+.lang button{padding:6px 14px;margin-right:6px;border:1px solid #888;background:#fff;cursor:pointer;border-radius:20px}.lang button.on{background:var(--c);color:#fff;border-color:var(--c)}
+.note{font-size:13px;color:#777;font-style:italic}
+.web{border:1px solid #bbb;border-radius:8px;overflow:hidden;background:#fff;box-shadow:0 6px 24px #0002}
+.bar{background:#ddd;padding:6px 10px;font-size:12px;color:#555}
+.hero{background:var(--c);color:#fff;padding:48px 24px;text-align:center;background-image:linear-gradient(135deg,var(--c),var(--d))}
+.hero h3{font-family:'Bodoni Moda',serif;font-size:clamp(28px,6vw,54px);margin:0}.hero .x{font-size:90px;font-family:'Bodoni Moda',serif;line-height:1;color:var(--a)}
+.menu{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;padding:10px;background:var(--p);font-size:13px;font-weight:600;color:var(--c)}
+.badge{display:inline-block;background:var(--a);color:#222;padding:8px 16px;margin-top:14px;font-weight:600;font-size:13px;letter-spacing:.08em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:var(--p);border-top:6px solid var(--c);padding:18px;min-height:230px;position:relative}
+.card h4{font-family:'Bodoni Moda',serif;font-size:22px;margin:0 0 10px;color:var(--c)}.card li{margin:6px 0;font-size:14px}.card ul{padding-left:18px;margin:0}
+.tag{position:absolute;right:8px;bottom:6px;font-size:10px;color:#999}
+.phone{width:200px;border:6px solid #222;border-radius:22px;overflow:hidden;background:#fff;font-size:11px;margin:0 auto}
+.phone .hero{padding:24px 10px}.phone .hero .x{font-size:50px}.phone .hero h3{font-size:20px}
+.mob{display:flex;gap:20px;align-items:center;flex-wrap:wrap;justify-content:center;margin-top:16px}
+form{background:#fff;padding:20px;border-radius:8px;box-shadow:0 4px 18px #0002}label{display:block;margin:10px 0;font-size:15px}textarea,input[type=text]{width:100%;padding:8px;font:inherit}
+.go{background:#222;color:#fff;border:0;padding:12px 22px;font:600 15px Montserrat;cursor:pointer;border-radius:6px}
+pre{background:#f0f0f0;padding:12px;white-space:pre-wrap}footer{text-align:center;padding:30px;color:#888;font-size:12px}
+</style></head><body>
+<header><h1>X Concurso Internacional de Canto<br>Martín y Soler</h1><p>5–7 de marzo de 2027 · Polinyà de Xúquer. Tres propuestas de identidad visual para tu validación. Toca cada pestaña, mira el cartel, la web y las piezas derivadas, y al final elige.</p></header>
+<nav id="nav"></nav><main id="m"></main>
+<section><h2>Tu elección</h2><form id="f"><label><input type="radio" name="p" value="1 · Azul Cobalto"> Propuesta 1 · Azul Cobalto</label><label><input type="radio" name="p" value="2 · Rojo Carmín"> Propuesta 2 · Rojo Carmín</label><label><input type="radio" name="p" value="3 · Terracota & Museo"> Propuesta 3 · Terracota & Museo</label>
+<label>Tu nombre<input type="text" id="n"></label><label>Comentarios o cambios<textarea id="c" rows="4"></textarea></label>
+<button type="button" class="go" id="gen">Generar resumen</button><pre id="out" hidden></pre><button type="button" class="go" id="cp" hidden>Copiar y enviar por WhatsApp</button></form></section>
+<footer>Material de validación · Piezas derivadas y datos de jurado, programa y premios son ilustrativos (maquetas), no datos confirmados.</footer>
+<script>
+const P=[{n:'Azul Cobalto',k:'proposta_1_azul_cobalto',c:'#1f3f9e',d:'#13286a',a:'#d9b25a',p:'#f3efe3'},
+{n:'Rojo Carmín',k:'proposta_2_vermelho_carmim',c:'#9b1b30',d:'#661120',a:'#e3c58a',p:'#f6ecdc'},
+{n:'Terracota & Museo',k:'proposta_3_terracota_museu',c:'#b64926',d:'#223d33',a:'#c49445',p:'#f1e8d6'}];
+const nav=document.getElementById('nav'),m=document.getElementById('m');
+function web(t){return `<div class="web"><div class="bar">🔒 www.concurscantpx.com</div><div class="menu"><span>INICIO</span><span>EL CONCURSO</span><span>JURADO</span><span>PROGRAMA</span><span>CONTACTO</span></div><div class="hero"><div class="x">X</div><h3>Concurso Internacional de Canto<br>Martín y Soler</h3><p>5 · 6 · 7 MARZO 2027 · Polinyà de Xúquer</p><span class="badge">INSCRIPCIONES PRÓXIMAMENTE</span><br><span class="badge" style="background:#fff">Bases próximamente</span></div></div>
+<div class="mob"><div class="phone"><div class="hero"><div class="x">X</div><h3>Martín y Soler</h3><span class="badge">PRÓXIMAMENTE</span></div><div class="menu">☰ MENÚ</div></div><p class="note" style="max-width:300px">Versión móvil. Maqueta ilustrativa: la estructura final de la web se definirá contigo.</p></div>`}
+function cards(){return `<div class="grid"><div class="card"><h4>Jurado</h4><ul><li>Nombre Apellido (por confirmar)</li><li>Nombre Apellido (por confirmar)</li><li>Nombre Apellido (por confirmar)</li></ul><span class="tag">maqueta</span></div>
+<div class="card"><h4>Programa</h4><ul><li>5 marzo · Primera fase</li><li>6 marzo · Semifinal</li><li>7 marzo · Final y gala</li></ul><span class="tag">horarios por confirmar</span></div>
+<div class="card"><h4>Premios</h4><ul><li>1.er premio (por confirmar)</li><li>2.º premio (por confirmar)</li><li>Premios especiales</li></ul><span class="tag">maqueta</span></div>
+<div class="card"><h4>Invitados</h4><ul><li>Invitado/a especial</li><li>Pianista acompañante</li><li>Recital de gala</li></ul><span class="tag">maqueta</span></div></div>`}
+function render(i){const t=P[i];m.style.setProperty('--c',t.c);m.style.setProperty('--d',t.d);m.style.setProperty('--a',t.a);m.style.setProperty('--p',t.p);
+m.innerHTML=`<section><h2>Propuesta ${i+1} · ${t.n}</h2><div class="flyer"><img id="im" src="img/${t.k}_es.jpg" alt="Cartel"><div><p class="lang">Idioma: <button class="on" data-l="es">Castellano</button><button data-l="val">Valencià</button><button data-l="en">English</button></p><p class="note">Formato 1080×1350 para redes sociales. Textos editables en las tres lenguas.</p></div></div>
+<h2>Cómo quedaría la web</h2>${web(t)}<h2>Piezas derivadas (maquetas)</h2>${cards()}</section>`;
+const lb=m.querySelectorAll('.lang button');lb.forEach(b=>b.onclick=()=>{lb.forEach(x=>x.classList.remove('on'));b.classList.add('on');document.getElementById('im').src=`img/${t.k}_${b.dataset.l}.jpg`});
+m.querySelector('.lang').style.setProperty('--c',t.c);[...nav.children].forEach((b,j)=>b.classList.toggle('on',j==i));scrollTo(0,0)}
+P.forEach((t,i)=>{const b=document.createElement('button');b.textContent=`Propuesta ${i+1} · ${t.n}`;b.onclick=()=>render(i);nav.appendChild(b)});render(0);
+gen.onclick=()=>{const s=document.querySelector('input[name=p]:checked');out.textContent=`Validación X Concurso Martín y Soler\nElección: ${s?s.value:'(sin elegir)'}\nNombre: ${n.value}\nComentarios: ${c.value}`;out.hidden=cp.hidden=false};
+cp.onclick=()=>{open('https://wa.me/?text='+encodeURIComponent(out.textContent))};
+</script></body></html>
